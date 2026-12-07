@@ -22,6 +22,8 @@ import androidx.compose.ui.unit.sp
 fun UiKitTimer(
     modifier: Modifier = Modifier,
 ) {
+    LoggerRender("UiKitTimer called")
+
     Column(
         modifier = modifier
             .size(296.dp, 100.dp)

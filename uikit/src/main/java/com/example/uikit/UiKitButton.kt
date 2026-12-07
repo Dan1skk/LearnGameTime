@@ -22,6 +22,8 @@ fun UiKitButton(
     name: String,
     modifier: Modifier = Modifier
 ) {
+    LoggerRender("UiKitButton called")
+
     TextButton(
         onClick = onClick,
         modifier = modifier

@@ -19,6 +19,8 @@ fun UiKitInputField(
     placeholder: String,
     modifier: Modifier = Modifier
 ) {
+    LoggerRender("UiKitInputField called")
+
     TextField(
         value = value,
         onValueChange = onValueChange,

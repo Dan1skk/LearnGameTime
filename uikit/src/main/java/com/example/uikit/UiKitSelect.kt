@@ -29,6 +29,8 @@ fun UiKitSelect(
     mainText: String,
     modifier: Modifier = Modifier
 ) {
+    LoggerRender("UiKitSelect called")
+
     Column(
         modifier = modifier,
         horizontalAlignment = Alignment.Start

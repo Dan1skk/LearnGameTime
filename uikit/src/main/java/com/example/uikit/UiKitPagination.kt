@@ -21,6 +21,8 @@ fun UiKitPagination(
     pageCount: Int,
     currentPage: Int
 ) {
+    LoggerRender("UiKitPagination called")
+
     Row(
         modifier = modifier,
         horizontalArrangement = Arrangement.spacedBy(10.dp),

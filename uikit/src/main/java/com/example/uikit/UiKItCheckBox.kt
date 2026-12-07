@@ -19,13 +19,16 @@ fun UiKitCheckBox(
     onCheckedChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    LoggerRender("UiKitCheckBox called")
 
     Box(
-        modifier = modifier.size(20.dp).border(
-            width = 2.dp,
-            color = Color(0XffFA5075),
-            RoundedCornerShape(4.dp)
-        ),
+        modifier = modifier
+            .size(20.dp)
+            .border(
+                width = 2.dp,
+                color = Color(0XffFA5075),
+                RoundedCornerShape(4.dp)
+            ),
         contentAlignment = Alignment.Center
     ) {
         Checkbox(

@@ -25,6 +25,8 @@ fun UiKitTertiaryButton(
     img: Int,
     text: String
 ) {
+    LoggerRender("UiKitTerriaryButton called")
+
     TextButton(onClick = onClick, modifier = modifier) {
         Row(
             verticalAlignment = Alignment.CenterVertically,

@@ -38,6 +38,8 @@ fun UiKitCard(
     imgModifier: Modifier = Modifier,
     onClick: () -> Unit
 ) {
+    LoggerRender("UiKitCard called")
+
     Box(
         modifier = modifier
             .fillMaxWidth()
