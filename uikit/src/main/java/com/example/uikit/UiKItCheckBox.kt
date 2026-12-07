@@ -2,6 +2,7 @@ package com.example.uikit
 
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CheckboxDefaults
@@ -20,7 +21,7 @@ fun UiKitCheckBox(
 ) {
 
     Box(
-        modifier = modifier.border(
+        modifier = modifier.size(20.dp).border(
             width = 2.dp,
             color = Color(0XffFA5075),
             RoundedCornerShape(4.dp)

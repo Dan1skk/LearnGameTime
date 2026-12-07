@@ -32,15 +32,15 @@ fun UiKitBottomBar(
     Box(
         modifier = modifier
             .fillMaxWidth()
-            .height(110.dp)
+            .height(114.dp)
     ) {
         Image(
             painter = painterResource(R.drawable.container__task_bar),
             contentDescription = null,
             modifier = Modifier
                 .fillMaxWidth()
-                .height(110.dp),
-            contentScale = ContentScale.Crop
+                .align(Alignment.BottomCenter),
+            contentScale = ContentScale.FillWidth
         )
         Row(
             modifier = Modifier.fillMaxWidth(),
