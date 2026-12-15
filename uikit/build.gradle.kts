@@ -6,7 +6,9 @@ plugins {
 android {
     namespace = "com.example.uikit"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 1
+        }
     }
 
     defaultConfig {
@@ -17,29 +19,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
-    }
-
-
-    // THERE
-    publishing {
-        singleVariant("release")
-    }
-
-
-}
-
-
-// THERE
-
-apply(plugin = "maven-publish")
-
-afterEvaluate {
-    extensions.configure<PublishingExtension>{
-        publications {
-            create<MavenPublication>("release") {
-                from(components["release"])
-            }
-        }
     }
 }
 
