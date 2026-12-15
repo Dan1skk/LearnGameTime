@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
@@ -21,6 +22,19 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.uikit.R
 
+@Preview(showBackground = true)
+@Composable
+private fun prBackrgrg() {
+    UiKitBottomBar(
+        statisticsClick = {},
+        discoverClick = {},
+        fabClick = {},
+        chatClick = {},
+        profileClick = {}
+    )
+}
+
+
 @Composable
 fun UiKitBottomBar(
     modifier: Modifier = Modifier,
@@ -34,15 +48,14 @@ fun UiKitBottomBar(
         modifier = modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .height(114.dp)
+            .height(109.dp)
     ) {
         Image(
             painter = painterResource(R.drawable.container__task_bar),
             contentDescription = null,
             modifier = Modifier
-                .fillMaxWidth()
-                .align(Alignment.BottomCenter),
-            contentScale = ContentScale.FillWidth
+                .fillMaxSize(),
+            contentScale = ContentScale.FillBounds
         )
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -70,15 +83,4 @@ fun UiKitBottomBar(
         }
 
     }
-}
-
-@Preview(showBackground = true)
-@Composable
-private fun aas() {
-    UiKitBottomBar(
-        statisticsClick = {},
-        discoverClick = {},
-        fabClick = {},
-        chatClick = {},
-        profileClick = {})
 }
