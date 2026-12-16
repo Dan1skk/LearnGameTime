@@ -27,13 +27,14 @@ import androidx.compose.ui.unit.sp
 fun UiKitSelect(
     topText: String? = null,
     mainText: String,
+    onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     LoggerRender("UiKitSelect called")
 
     Column(
-        modifier = modifier,
-        horizontalAlignment = Alignment.Start
+        horizontalAlignment = Alignment.Start,
+        modifier = modifier
     ) {
         if (topText != null) {
             Text(
@@ -46,7 +47,7 @@ fun UiKitSelect(
         }
         Row(
             verticalAlignment = Alignment.CenterVertically,
-            modifier = Modifier.clickable(onClick = { })
+            modifier = Modifier.clickable(onClick = onClick)
         ) {
             Text(mainText, fontSize = 12.sp, fontFamily = FontFamily(Font(R.font.poppins_reg)))
             Spacer(Modifier.width(16.dp))
