@@ -20,7 +20,8 @@ import androidx.compose.ui.unit.sp
 fun UiKitButton(
     onClick: () -> Unit,
     name: String,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    enabledState: Boolean = true
 ) {
     LoggerRender("UiKitButton called")
 
@@ -30,15 +31,22 @@ fun UiKitButton(
             .size(width = 224.dp, height = 58.dp)
             .background(
                 UiKitColor.redGradientMain,
-                RoundedCornerShape(100)
+                RoundedCornerShape(100),
+                alpha = if (!enabledState) 0.5f else 1f
             ),
-
+        shape = RoundedCornerShape(100),
+        enabled = enabledState,
+        colors = ButtonDefaults.textButtonColors(
+            containerColor = Color.Transparent,
+            disabledContainerColor = Color.Transparent,
+            contentColor = Color.White,
+            disabledContentColor = Color.White.copy(alpha = 0.7f)
+        )
         ) {
         Text(
             name,
             fontFamily = FontFamily(Font(R.font.poppins_semibold)),
             fontSize = 14.sp,
-            color = Color.White
         )
     }
 }
